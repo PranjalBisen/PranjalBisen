@@ -1,55 +1,5 @@
----
+Hey, I'm Pranjal.
 
-## 👋 Hi, I'm Pranjal D Bisen
+I spend most of my time around applied AI, backend systems, and algorithms, mostly graphs, data structures, and competitive programming. Outside of work, I like building things from scratch in Python, Go, and C++ to see how databases, protocols, and infra actually behave under the hood.
 
-### 🚀 About Me
-I am a **Tech Enthusiast** and **Collegiate Learner** with a passion for leveraging Artificial Intelligence to solve real-world challenges. I specialize in building models, crafting scalable solutions, and collaborating on innovative open-source projects. I strive to merge **technology** and **creativity** to make impactful contributions.
-
----
-
-### 🔭 Currently Exploring
-- Advanced **Machine Learning** and **Deep Learning** techniques.
-- Building scalable **AI-powered solutions** for real-life challenges.
-- Mastering **Large Language Models (LLMs)** and integrating them into practical applications.
-
----
-
-### ⚡ Fun Fact
-The world of Machine Learning and Deep Learning excites me because of its unpredictable nature — a little tweak in hyperparameters can lead to breakthroughs! It's like being a chef who perfects recipes with code!
-
----
-
-### 🛠️ Skills and Tools
-#### **Languages**
-- Python, C++, SQL, NoSQL
-#### **Frameworks**
-- Streamlit, Flask, HuggingFace, TensorFlow, Keras
-#### **Libraries**
-- PyTorch, LangChain, Transformers, Scikit-learn, Pandas, NumPy, Matplotlib
-#### **Tools**
-- Git, Docker, Jupyter, VS Code, PostgreSQL, MongoDB
-#### **Technical Areas**
-- Data Structures and Algorithms (DSA)
-- Machine Learning (ML), Deep Learning (DL)
-- Natural Language Processing (NLP), Large Language Models (LLMs)
-- Model Fine-tuning and Deployment
-
----
-
-### 🏆 Competitive Programming
-- **CodeChef**: [shunsuikyoraku](https://www.codechef.com/users/shunsuikyoraku)  
-- **Codeforces**: [shunsuikyoraku](https://codeforces.com/profile/ShunsuiKyoraku)
-- **LeetCode**: [shunsuikyoraku](https://leetcode.com/u/PranjalBisen/)
-
----
-
-### 🌐 Let's Connect
-- **Email**: pranjaldbisen@gmail.com  
-- **LinkedIn**: [Pranjal D Bisen](https://www.linkedin.com/in/pranjal-bisen-a63493255/)  
-- **GitHub**: [Pranjal Bisen](https://github.com/pranjalbisen)  
-
----
-
-🍺 _"Coding fuels my passion, and caffeine keeps the bugs at bay."_ 
-
---- 
+Currently digging into inference systems, distributed systems internals, and Go + Python architectures. Off the clock, it's usually chess, sports, or ricing my terminal setup.
